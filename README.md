@@ -1,16 +1,32 @@
-## Hi there 👋
+Hi, I'm Palak 👋
 
-<!--
-**ipalakgupta27/ipalakgupta27** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Product Engineer building AI products with React, TypeScript & Go.
 
-Here are some ideas to get you started:
+I build software end-to-end — from API contracts and architecture to the last pixel of UI. 4+ years shipping multi-tenant SaaS: Go microservices, a Storybook-driven design system used across products, and frontend performance work that actually moves numbers.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Too curious to build just one thing ☕ — so I build in public and share the receipts: what worked, what broke, and what I'd never build again.
+
+### 🔨 Currently building
+________
+- Speakzy — 1-minute daily speaking practice
+- Speak for a minute, get your transcript, pace, filler-word count and longest pause. Audio is transcribed in-browser, so recordings never leave your device.
+- Currently running a 7-day challenge toward the first 100 completed takes. 
+
+### 🧰 What I work with
+___
+Frontend: React, Next.js, TypeScript, Tailwind CSS, Storybook, Redux / Zustand
+Backend: Go, Node.js, REST APIs, PostgreSQL, MongoDB, Redis
+Cloud & tooling: AWS, Docker, CI/CD, OpenTelemetry, Sentry
+Testing: Jest, React Testing Library, TDD
+
+### 📌 Also built
+________
+Code Snippet — a fast, low-friction code-sharing platform with real-time storage for instant create / copy / share. React · Tailwind CSS · Firebase
+
+### 🌱 Currently onto
+Growing Speakzy to its first 100 users
+Writing about AI product engineering — sharp claims, real mechanisms, honest trade-offs
+Open to Product Engineer / Software Engineer roles and interesting AI product builds
+
+🔗 Find me here also
+Portfolio · LinkedIn · X · Speakzy
