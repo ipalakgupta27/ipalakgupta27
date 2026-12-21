@@ -16,7 +16,7 @@ Too curious to build just one thing so I build in public and share the receipts:
 
 ### 🔨 Currently building
 
-### [Speakzy](https://speakzy.club) — 1-minute daily speaking practice
+### [Speakzy.club](https://speakzy.club) — 1-minute daily speaking practice
 
 Speak for a minute, get your transcript, pace, filler-word count and longest pause. Audio is transcribed **in-browser**, so recordings never leave your device.
 
